@@ -1,0 +1,22 @@
+# Ambientes e caches Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Saídas locais da demonstração
+/entrada.csv
+/resultado.csv
+
+# Materiais locais deliberadamente fora da vitrine pública
+/data/
+/reports/
+/entrada_antiga.csv
+/entrada_dados_publicos.csv
+/[[]PUBLICO[]]*.csv
+
+# Apenas o artefato publicado deve ser versionado
+/models/*.joblib
+!/models/model.joblib

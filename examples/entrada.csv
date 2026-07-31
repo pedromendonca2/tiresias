@@ -1,0 +1,14 @@
+id,tipo,cidade,bairro,area_util,quartos,banheiros,vagas,condominio,iptu
+1,casa,vitoria,mata da praia,283.0,4.0,5.0,4.0,,
+2,casa,serra,valparaiso,242.0,4.0,3.0,3.0,0.1,375.96
+3,casa,vila velha,jaburuna,256.0,3.0,5.0,,,
+4,casa,vitoria,ilha do boi,523.0,3.0,5.0,2.0,,
+5,apartamento,cariacica,campo grande,70.0,3.0,2.0,0.0,,
+6,apartamento,cariacica,campo grande,130.0,3.0,2.0,0.0,,
+7,apartamento,serra,laranjeiras,129.0,3.0,3.0,2.0,491.19,362.76
+8,apartamento,vila velha,praia de itaparica,61.73,2.0,2.0,1.0,403.08,872.34
+9,apartamento,vila velha,itapua,90.0,3.0,3.0,2.0,547.21,921.60
+10,apartamento,vitoria,santa lucia,80.0,3.0,1.0,1.0,,
+11,apartamento,vitoria,jardim camburi,70.0,2.0,2.0,1.0,256.0,472.90
+12,apartamento,vitoria,jardim da penha,38.0,2.0,1.0,0.0,,
+13,apartamento,guarapari,centro,53.0,1.0,1.0,1.0,,
