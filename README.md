@@ -2,7 +2,7 @@
 
 > Uma referência de aluguel residencial para a Grande Vitória, em segundos.
 
-[![verificação](https://github.com/ia-ufes/2026-1-projeto-grupo-14/actions/workflows/ci.yml/badge.svg)](https://github.com/ia-ufes/2026-1-projeto-grupo-14/actions/workflows/ci.yml)
+[![verificação](https://github.com/pedromendonca2/tiresias/actions/workflows/ci.yml/badge.svg)](https://github.com/pedromendonca2/tiresias/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![escopo](https://img.shields.io/badge/escopo-Grande%20Vitória-6C4BF4)
 
@@ -18,8 +18,8 @@ fora do escopo e funciona inteiramente em ambiente local.
 ## Experimente
 
 ```bash
-git clone https://github.com/ia-ufes/2026-1-projeto-grupo-14.git
-cd 2026-1-projeto-grupo-14
+git clone https://github.com/pedromendonca2/tiresias.git
+cd tiresias
 
 python3 -m venv .venv
 source .venv/bin/activate
